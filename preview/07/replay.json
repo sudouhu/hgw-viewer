@@ -1,0 +1,1036 @@
+{
+  "schema_version": "0.2-preview",
+  "id": "hgw-demo-07",
+  "title": "交錯する夜 — 日程別観戦",
+  "factions": [
+    {
+      "id": "Saber",
+      "short": "剣",
+      "hp_max": 130,
+      "mp_max": 100
+    },
+    {
+      "id": "Archer",
+      "short": "弓",
+      "hp_max": 120,
+      "mp_max": 100
+    },
+    {
+      "id": "Lancer",
+      "short": "槍",
+      "hp_max": 120,
+      "mp_max": 100
+    },
+    {
+      "id": "Rider",
+      "short": "騎",
+      "hp_max": 135,
+      "mp_max": 100
+    },
+    {
+      "id": "Caster",
+      "short": "術",
+      "hp_max": 100,
+      "mp_max": 100
+    },
+    {
+      "id": "Assassin",
+      "short": "殺",
+      "hp_max": 110,
+      "mp_max": 100
+    },
+    {
+      "id": "Berserker",
+      "short": "狂",
+      "hp_max": 140,
+      "mp_max": 100
+    }
+  ],
+  "scenes": [
+    {
+      "id": "summon-Lancer",
+      "title": "Lancerの召喚",
+      "chapter": "開戦前",
+      "steps": [
+        {
+          "actor": "Lancer",
+          "title": "召喚結果",
+          "question": "水城遼の儀式に応じるのは？",
+          "pre": "地下室の石床に、赤い魔力が走った。遼は父の触媒を握りしめる。",
+          "options": [
+            {
+              "label": "応答",
+              "weight": 85
+            },
+            {
+              "label": "不発",
+              "weight": 15
+            }
+          ],
+          "roll": 18,
+          "after": "風が巻き上がり、槍を携えた騎士が立った。|「お前が俺のマスターか？」",
+          "changes": [
+            {
+              "id": "Lancer",
+              "status": "alive",
+              "master": "水城遼",
+              "servant": "赤槍の騎士",
+              "wish": "失った家族との時間",
+              "hp": 120,
+              "mp": 100,
+              "seals": 3
+            }
+          ],
+          "effect": "summon",
+          "importance": "medium"
+        }
+      ],
+      "day": 0,
+      "phase": "opening",
+      "unit": "Lancer",
+      "kind": "faction"
+    },
+    {
+      "id": "summon-Saber",
+      "title": "Saberの召喚",
+      "chapter": "開戦前",
+      "steps": [
+        {
+          "actor": "Saber",
+          "title": "召喚結果",
+          "question": "別の屋敷の儀式は成功するか？",
+          "pre": "街の反対側。白石葵は静かに詠唱を終えた。",
+          "options": [
+            {
+              "label": "応答",
+              "weight": 90
+            },
+            {
+              "label": "不発",
+              "weight": 10
+            }
+          ],
+          "roll": 43,
+          "after": "金色の光が収束し、剣を携えた騎士が姿を現した。|葵は深く息を吐いた。",
+          "changes": [
+            {
+              "id": "Saber",
+              "status": "alive",
+              "master": "白石葵",
+              "servant": "白銀の剣士",
+              "wish": "家の呪いを断つ",
+              "hp": 130,
+              "mp": 100,
+              "seals": 3
+            }
+          ],
+          "effect": "summon",
+          "importance": "medium"
+        }
+      ],
+      "day": 0,
+      "phase": "opening",
+      "unit": "Saber",
+      "kind": "faction"
+    },
+    {
+      "id": "summon-Archer",
+      "title": "Archerの召喚",
+      "chapter": "開戦前",
+      "steps": [
+        {
+          "actor": "Archer",
+          "title": "召喚結果",
+          "question": "弓兵の召喚は成功するか？",
+          "pre": "屋上で黒瀬真は夜空を見上げた。魔力が足元へ集まる。",
+          "options": [
+            {
+              "label": "応答",
+              "weight": 90
+            },
+            {
+              "label": "不発",
+              "weight": 10
+            }
+          ],
+          "roll": 22,
+          "after": "赤い外套の弓兵が現れ、眼下の街を一瞥した。",
+          "changes": [
+            {
+              "id": "Archer",
+              "status": "alive",
+              "master": "黒瀬真",
+              "servant": "赤衣の弓兵",
+              "wish": "過去の過ちを償う",
+              "hp": 120,
+              "mp": 100,
+              "seals": 3
+            }
+          ],
+          "effect": "summon",
+          "importance": "medium"
+        }
+      ],
+      "day": 0,
+      "phase": "opening",
+      "unit": "Archer",
+      "kind": "faction"
+    },
+    {
+      "id": "summon-Rider",
+      "title": "Riderの召喚",
+      "chapter": "開戦前",
+      "steps": [
+        {
+          "actor": "Rider",
+          "title": "召喚結果",
+          "question": "騎兵の召喚は成功するか？",
+          "pre": "古い車庫の中心で三枝環が触媒を掲げる。",
+          "options": [
+            {
+              "label": "応答",
+              "weight": 90
+            },
+            {
+              "label": "不発",
+              "weight": 10
+            }
+          ],
+          "roll": 39,
+          "after": "重い足音とともに騎兵が現れた。環は思わず後ずさった。",
+          "changes": [
+            {
+              "id": "Rider",
+              "status": "alive",
+              "master": "三枝環",
+              "servant": "疾風の騎兵",
+              "wish": "自由な旅路",
+              "hp": 135,
+              "mp": 100,
+              "seals": 3
+            }
+          ],
+          "effect": "summon",
+          "importance": "medium"
+        }
+      ],
+      "day": 0,
+      "phase": "opening",
+      "unit": "Rider",
+      "kind": "faction"
+    },
+    {
+      "id": "summon-Caster",
+      "title": "Casterの召喚",
+      "chapter": "開戦前",
+      "steps": [
+        {
+          "actor": "Caster",
+          "title": "召喚結果",
+          "question": "魔術師の召喚は成功するか？",
+          "pre": "閉ざされた書庫で霧島澪が最後の文字を刻む。",
+          "options": [
+            {
+              "label": "応答",
+              "weight": 90
+            },
+            {
+              "label": "不発",
+              "weight": 10
+            }
+          ],
+          "roll": 7,
+          "after": "青白い光の中から魔術師が現れた。",
+          "changes": [
+            {
+              "id": "Caster",
+              "status": "alive",
+              "master": "霧島澪",
+              "servant": "蒼衣の魔術師",
+              "wish": "知識の探究",
+              "hp": 100,
+              "mp": 100,
+              "seals": 3
+            }
+          ],
+          "effect": "summon",
+          "importance": "medium"
+        }
+      ],
+      "day": 0,
+      "phase": "opening",
+      "unit": "Caster",
+      "kind": "faction"
+    },
+    {
+      "id": "summon-Assassin",
+      "title": "Assassinの召喚",
+      "chapter": "開戦前",
+      "steps": [
+        {
+          "actor": "Assassin",
+          "title": "召喚結果",
+          "question": "暗殺者の召喚は成功するか？",
+          "pre": "無人の工房で遠野朔が声を潜める。",
+          "options": [
+            {
+              "label": "応答",
+              "weight": 90
+            },
+            {
+              "label": "不発",
+              "weight": 10
+            }
+          ],
+          "roll": 54,
+          "after": "影が人の形を取った。朔はその静けさに息を呑む。",
+          "changes": [
+            {
+              "id": "Assassin",
+              "status": "alive",
+              "master": "遠野朔",
+              "servant": "影の従者",
+              "wish": "束縛からの解放",
+              "hp": 110,
+              "mp": 100,
+              "seals": 3
+            }
+          ],
+          "effect": "summon",
+          "importance": "medium"
+        }
+      ],
+      "day": 0,
+      "phase": "opening",
+      "unit": "Assassin",
+      "kind": "faction"
+    },
+    {
+      "id": "summon-Berserker",
+      "title": "Berserkerの召喚",
+      "chapter": "開戦前",
+      "steps": [
+        {
+          "actor": "Berserker",
+          "title": "召喚結果",
+          "question": "狂戦士の召喚は成功するか？",
+          "pre": "地下倉庫の床が震える。相馬玄は魔力を注ぎ続けた。",
+          "options": [
+            {
+              "label": "応答",
+              "weight": 90
+            },
+            {
+              "label": "不発",
+              "weight": 10
+            }
+          ],
+          "roll": 81,
+          "after": "黒鎧の巨体が現れ、低く唸った。",
+          "changes": [
+            {
+              "id": "Berserker",
+              "status": "alive",
+              "master": "相馬玄",
+              "servant": "黒鎧の騎士",
+              "wish": "失われた名誉",
+              "hp": 140,
+              "mp": 100,
+              "seals": 3
+            }
+          ],
+          "effect": "summon",
+          "importance": "medium"
+        }
+      ],
+      "day": 0,
+      "phase": "opening",
+      "unit": "Berserker",
+      "kind": "faction"
+    },
+    {
+      "id": "s03",
+      "title": "交渉の席",
+      "chapter": "第1日・昼",
+      "steps": [
+        {
+          "actor": "Saber",
+          "title": "接触方針",
+          "question": "白石陣営は水城陣営にどう接するか？",
+          "pre": "葵は廃教会の入口で遼と向かい合った。双方の従者が距離を保つ。",
+          "options": [
+            {
+              "label": "同盟提案",
+              "weight": 50
+            },
+            {
+              "label": "情報交換",
+              "weight": 30
+            },
+            {
+              "label": "拒絶",
+              "weight": 20
+            }
+          ],
+          "roll": 32,
+          "after": "「今は争うべき時ではないわ」葵は協力を申し出た。",
+          "changes": [],
+          "effect": "none",
+          "importance": "high"
+        },
+        {
+          "actor": "Lancer",
+          "title": "同盟への返答",
+          "question": "水城陣営は申し出を受けるか？",
+          "pre": "遼は槍兵に視線を送った。相手を信じるべきだろうか。",
+          "options": [
+            {
+              "label": "受諾",
+              "weight": 60
+            },
+            {
+              "label": "保留",
+              "weight": 25
+            },
+            {
+              "label": "拒否",
+              "weight": 15
+            }
+          ],
+          "roll": 46,
+          "after": "遼は手を差し出した。二人は今夜だけでも協力することを誓う。",
+          "changes": [
+            {
+              "id": "Lancer",
+              "relation": "Saberと同盟"
+            },
+            {
+              "id": "Saber",
+              "relation": "Lancerと同盟"
+            }
+          ],
+          "effect": "none",
+          "importance": "high"
+        }
+      ],
+      "day": 1,
+      "phase": "day",
+      "unit": "Saber・Lancer",
+      "kind": "faction"
+    },
+    {
+      "id": "day1-Archer",
+      "title": "Archerの行動",
+      "chapter": "第1日・昼",
+      "steps": [
+        {
+          "actor": "Archer",
+          "title": "行動選択",
+          "question": "Archer陣営は何を優先するか？",
+          "pre": "弓兵は屋上から街を見下ろした。",
+          "options": [
+            {
+              "label": "休息",
+              "weight": 40
+            },
+            {
+              "label": "準備",
+              "weight": 35
+            },
+            {
+              "label": "調査",
+              "weight": 25
+            }
+          ],
+          "roll": 50,
+          "after": "弓兵は武器の確認を終えた。",
+          "changes": [],
+          "effect": "none",
+          "importance": "low"
+        }
+      ],
+      "day": 1,
+      "phase": "day",
+      "unit": "Archer",
+      "kind": "faction"
+    },
+    {
+      "id": "day1-Rider",
+      "title": "Riderの行動",
+      "chapter": "第1日・昼",
+      "steps": [
+        {
+          "actor": "Rider",
+          "title": "行動選択",
+          "question": "Rider陣営は何を優先するか？",
+          "pre": "騎兵は車庫で地図を広げた。",
+          "options": [
+            {
+              "label": "休息",
+              "weight": 40
+            },
+            {
+              "label": "準備",
+              "weight": 35
+            },
+            {
+              "label": "調査",
+              "weight": 25
+            }
+          ],
+          "roll": 50,
+          "after": "環は夜のために装備を整えた。",
+          "changes": [],
+          "effect": "none",
+          "importance": "low"
+        }
+      ],
+      "day": 1,
+      "phase": "day",
+      "unit": "Rider",
+      "kind": "faction"
+    },
+    {
+      "id": "day1-Caster",
+      "title": "Casterの行動",
+      "chapter": "第1日・昼",
+      "steps": [
+        {
+          "actor": "Caster",
+          "title": "行動選択",
+          "question": "Caster陣営は何を優先するか？",
+          "pre": "魔術師は書庫に戻った。",
+          "options": [
+            {
+              "label": "休息",
+              "weight": 40
+            },
+            {
+              "label": "準備",
+              "weight": 35
+            },
+            {
+              "label": "調査",
+              "weight": 25
+            }
+          ],
+          "roll": 50,
+          "after": "結界の準備が進んだ。",
+          "changes": [],
+          "effect": "none",
+          "importance": "low"
+        }
+      ],
+      "day": 1,
+      "phase": "day",
+      "unit": "Caster",
+      "kind": "faction"
+    },
+    {
+      "id": "day1-Assassin",
+      "title": "Assassinの行動",
+      "chapter": "第1日・昼",
+      "steps": [
+        {
+          "actor": "Assassin",
+          "title": "行動選択",
+          "question": "Assassin陣営は何を優先するか？",
+          "pre": "影の従者は人目を避けて工房へ戻った。",
+          "options": [
+            {
+              "label": "休息",
+              "weight": 40
+            },
+            {
+              "label": "準備",
+              "weight": 35
+            },
+            {
+              "label": "調査",
+              "weight": 25
+            }
+          ],
+          "roll": 50,
+          "after": "朔は退路を確かめた。",
+          "changes": [],
+          "effect": "none",
+          "importance": "low"
+        }
+      ],
+      "day": 1,
+      "phase": "day",
+      "unit": "Assassin",
+      "kind": "faction"
+    },
+    {
+      "id": "day1-Berserker",
+      "title": "Berserkerの行動",
+      "chapter": "第1日・昼",
+      "steps": [
+        {
+          "actor": "Berserker",
+          "title": "行動選択",
+          "question": "Berserker陣営は何を優先するか？",
+          "pre": "玄は黒鎧の騎士を前に、夜の方針を考えた。",
+          "options": [
+            {
+              "label": "休息",
+              "weight": 40
+            },
+            {
+              "label": "準備",
+              "weight": 35
+            },
+            {
+              "label": "調査",
+              "weight": 25
+            }
+          ],
+          "roll": 50,
+          "after": "玄は魔力の供給を確かめた。",
+          "changes": [],
+          "effect": "none",
+          "importance": "low"
+        }
+      ],
+      "day": 1,
+      "phase": "day",
+      "unit": "Berserker",
+      "kind": "faction"
+    },
+    {
+      "id": "s04",
+      "title": "廃駅の遭遇",
+      "chapter": "第1日・夜",
+      "teams": [
+        [
+          "Saber",
+          "Lancer"
+        ],
+        [
+          "Berserker"
+        ]
+      ],
+      "steps": [
+        {
+          "actor": "Saber",
+          "title": "索敵",
+          "question": "合同索敵で敵を発見するか？",
+          "pre": "二騎は廃駅へ足を踏み入れた。暗がりから重い音が聞こえる。",
+          "options": [
+            {
+              "label": "接敵",
+              "weight": 65
+            },
+            {
+              "label": "痕跡のみ",
+              "weight": 35
+            }
+          ],
+          "roll": 20,
+          "after": "黒鎧の騎士が柱の陰から姿を現した。",
+          "changes": [],
+          "effect": "none",
+          "importance": "medium"
+        },
+        {
+          "actor": "Berserker",
+          "title": "戦闘方針",
+          "question": "黒鎧の騎士はどう動くか？",
+          "pre": "剣士と槍兵が陣形を取る。黒鎧は二騎を見据えた。",
+          "options": [
+            {
+              "label": "攻撃",
+              "weight": 80
+            },
+            {
+              "label": "撤退",
+              "weight": 20
+            }
+          ],
+          "roll": 62,
+          "after": "黒鎧は咆哮し、剣を振り上げた。",
+          "changes": [],
+          "effect": "none",
+          "importance": "medium"
+        },
+        {
+          "actor": "Saber / Lancer",
+          "title": "合同攻防",
+          "question": "二対一の攻防はどちらが優勢か？",
+          "pre": "葵と遼が後方から魔力を送る。二騎は左右に分かれた。",
+          "options": [
+            {
+              "label": "同盟側優勢",
+              "weight": 60
+            },
+            {
+              "label": "拮抗",
+              "weight": 20
+            },
+            {
+              "label": "狂戦士優勢",
+              "weight": 20
+            }
+          ],
+          "roll": 34,
+          "after": "剣士が大剣を受け止め、槍兵の一撃が黒鎧を捉えた。",
+          "changes": [
+            {
+              "id": "Saber",
+              "hp": 112,
+              "mp": 91
+            },
+            {
+              "id": "Lancer",
+              "hp": 108,
+              "mp": 92
+            },
+            {
+              "id": "Berserker",
+              "hp": 92,
+              "mp": 88
+            }
+          ],
+          "effect": "attack",
+          "importance": "high"
+        },
+        {
+          "actor": "Lancer",
+          "title": "能力選択",
+          "question": "槍兵は切り札を使うか？",
+          "pre": "黒鎧が再び立ち上がる。槍兵は残る魔力を確認した。",
+          "options": [
+            {
+              "label": "通常攻撃",
+              "weight": 45
+            },
+            {
+              "label": "宝具",
+              "weight": 35
+            },
+            {
+              "label": "温存",
+              "weight": 20
+            }
+          ],
+          "roll": 68,
+          "after": "「ここで決める」赤い魔力が槍に集まった。",
+          "changes": [],
+          "effect": "none",
+          "importance": "high"
+        },
+        {
+          "actor": "Lancer",
+          "title": "宝具効果",
+          "question": "宝具は敵に届くか？",
+          "pre": "剣士が退路を確保する。槍兵は狙いを定めた。",
+          "options": [
+            {
+              "label": "命中",
+              "weight": 75
+            },
+            {
+              "label": "防御",
+              "weight": 25
+            }
+          ],
+          "roll": 63,
+          "after": "赤い閃光がホームを裂いた。黒鎧は膝をつくが、まだ剣を握っている。",
+          "changes": [
+            {
+              "id": "Lancer",
+              "mp": 62
+            },
+            {
+              "id": "Berserker",
+              "hp": 20
+            }
+          ],
+          "effect": "np",
+          "importance": "critical"
+        },
+        {
+          "actor": "Berserker",
+          "title": "撤退判定",
+          "question": "黒鎧は戦場を離脱できるか？",
+          "pre": "黒鎧が暗がりへと視線を走らせた。",
+          "options": [
+            {
+              "label": "成功",
+              "weight": 60
+            },
+            {
+              "label": "失敗",
+              "weight": 40
+            }
+          ],
+          "roll": 19,
+          "after": "巨体は闇に消えた。二騎は深追いしなかった。",
+          "changes": [],
+          "effect": "none",
+          "importance": "high"
+        }
+      ],
+      "day": 1,
+      "phase": "night",
+      "unit": "A",
+      "kind": "front"
+    },
+    {
+      "id": "s05",
+      "title": "屋上の戦い",
+      "chapter": "第1日・夜",
+      "teams": [
+        [
+          "Archer"
+        ],
+        [
+          "Assassin"
+        ]
+      ],
+      "steps": [
+        {
+          "actor": "Assassin",
+          "title": "奇襲判定",
+          "question": "暗殺者の奇襲は成功するか？",
+          "pre": "黒瀬は屋上で街の明かりを数えていた。弓兵が不意に振り向く。",
+          "options": [
+            {
+              "label": "成功",
+              "weight": 55
+            },
+            {
+              "label": "失敗",
+              "weight": 45
+            }
+          ],
+          "roll": 21,
+          "after": "影が距離を詰めた。弓兵は肩をかすめられ、後退する。",
+          "changes": [
+            {
+              "id": "Archer",
+              "hp": 96,
+              "mp": 95
+            },
+            {
+              "id": "Assassin",
+              "mp": 92
+            }
+          ],
+          "effect": "attack",
+          "importance": "high"
+        },
+        {
+          "actor": "Archer",
+          "title": "反撃判定",
+          "question": "弓兵は反撃の機会を得るか？",
+          "pre": "弓兵は足場を確かめ、影の動きを追った。",
+          "options": [
+            {
+              "label": "優勢",
+              "weight": 55
+            },
+            {
+              "label": "拮抗",
+              "weight": 25
+            },
+            {
+              "label": "劣勢",
+              "weight": 20
+            }
+          ],
+          "roll": 41,
+          "after": "弓兵の反撃が影を捉えた。暗殺者は姿勢を崩す。",
+          "changes": [
+            {
+              "id": "Archer",
+              "mp": 87
+            },
+            {
+              "id": "Assassin",
+              "hp": 67,
+              "mp": 84
+            }
+          ],
+          "effect": "attack",
+          "importance": "high"
+        },
+        {
+          "actor": "Assassin",
+          "title": "撤退判定",
+          "question": "暗殺者は離脱できるか？",
+          "pre": "風が吹き抜ける屋上。影は低く身をかがめた。",
+          "options": [
+            {
+              "label": "成功",
+              "weight": 65
+            },
+            {
+              "label": "失敗",
+              "weight": 35
+            }
+          ],
+          "roll": 15,
+          "after": "影は夜に溶けた。黒瀬はようやく息を吐く。",
+          "changes": [],
+          "effect": "none",
+          "importance": "high"
+        }
+      ],
+      "day": 1,
+      "phase": "night",
+      "unit": "B",
+      "kind": "front"
+    },
+    {
+      "id": "night1-Rider",
+      "title": "Riderの行動",
+      "chapter": "第1日・夜",
+      "steps": [
+        {
+          "actor": "Rider",
+          "title": "行動選択",
+          "question": "Rider陣営は何を優先するか？",
+          "pre": "環は車庫で夜の報告を待った。",
+          "options": [
+            {
+              "label": "休息",
+              "weight": 40
+            },
+            {
+              "label": "準備",
+              "weight": 35
+            },
+            {
+              "label": "調査",
+              "weight": 25
+            }
+          ],
+          "roll": 50,
+          "after": "騎兵は翌日のために装備を整えた。",
+          "changes": [],
+          "effect": "none",
+          "importance": "low"
+        }
+      ],
+      "day": 1,
+      "phase": "night",
+      "unit": "Rider",
+      "kind": "faction"
+    },
+    {
+      "id": "night1-Caster",
+      "title": "Casterの行動",
+      "chapter": "第1日・夜",
+      "steps": [
+        {
+          "actor": "Caster",
+          "title": "行動選択",
+          "question": "Caster陣営は何を優先するか？",
+          "pre": "澪は書庫の明かりを落とした。",
+          "options": [
+            {
+              "label": "休息",
+              "weight": 40
+            },
+            {
+              "label": "準備",
+              "weight": 35
+            },
+            {
+              "label": "調査",
+              "weight": 25
+            }
+          ],
+          "roll": 50,
+          "after": "魔術師は結界を整え、拠点を守った。",
+          "changes": [],
+          "effect": "none",
+          "importance": "low"
+        }
+      ],
+      "day": 1,
+      "phase": "night",
+      "unit": "Caster",
+      "kind": "faction"
+    },
+    {
+      "id": "day2-Caster",
+      "title": "Casterの朝",
+      "chapter": "第2日・昼",
+      "steps": [
+        {
+          "actor": "Caster",
+          "title": "昼行動",
+          "question": "魔術師陣営は何を優先するか？",
+          "pre": "澪は机に広げた地図を眺める。今夜までにできることは限られている。",
+          "options": [
+            {
+              "label": "陣地強化",
+              "weight": 60
+            },
+            {
+              "label": "情報収集",
+              "weight": 25
+            },
+            {
+              "label": "休息",
+              "weight": 15
+            }
+          ],
+          "roll": 28,
+          "after": "魔術師は書庫の結界を強め始めた。",
+          "changes": [
+            {
+              "id": "Caster",
+              "relation": "陣地強化済み"
+            }
+          ],
+          "effect": "none",
+          "importance": "low"
+        }
+      ],
+      "day": 2,
+      "phase": "day",
+      "unit": "Caster",
+      "kind": "faction"
+    },
+    {
+      "id": "day2-Rider",
+      "title": "Riderの朝",
+      "chapter": "第2日・昼",
+      "steps": [
+        {
+          "actor": "Rider",
+          "title": "昼行動",
+          "question": "騎兵陣営は何を優先するか？",
+          "pre": "環は夜の戦いについて聞いた。騎兵は外へ行こうと促す。",
+          "options": [
+            {
+              "label": "調査",
+              "weight": 50
+            },
+            {
+              "label": "準備",
+              "weight": 30
+            },
+            {
+              "label": "休息",
+              "weight": 20
+            }
+          ],
+          "roll": 35,
+          "after": "二人は街へ出た。試作の観戦はここで幕を閉じる。",
+          "changes": [],
+          "effect": "none",
+          "importance": "low"
+        }
+      ],
+      "day": 2,
+      "phase": "day",
+      "unit": "Rider",
+      "kind": "faction"
+    }
+  ]
+}
