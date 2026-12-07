@@ -1318,7 +1318,7 @@
             }
           ],
           "roll": 32,
-          "after": "蒼い光が床を走る。騎兵の足取りが重くなった。",
+          "after": "蒼い光が床を走る。魔術師は結界の中心で杖を掲げた。",
           "changes": [
             {
               "id": "Caster",
@@ -1326,7 +1326,23 @@
               "buffs": [
                 "防御強化"
               ]
-            },
+            }
+          ],
+          "effect": "skill",
+          "importance": "high",
+          "battle": {
+            "round": 1,
+            "distance": "中",
+            "advantage": 10
+          }
+        },
+        {
+          "actor": "Caster",
+          "title": "結界の効果",
+          "question": "確定イベント",
+          "pre": "光の輪が騎兵の足元に広がった。",
+          "after": "騎兵の足取りが重くなった。",
+          "changes": [
             {
               "id": "Rider",
               "debuffs": [
@@ -1334,8 +1350,9 @@
               ]
             }
           ],
-          "effect": "skill",
+          "effect": "debuff",
           "importance": "high",
+          "event": true,
           "battle": {
             "round": 1,
             "distance": "中",
